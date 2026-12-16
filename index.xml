@@ -1,89 +1,174 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-  <channel>
-    <title>AI-Trust ZT GmbH – Unabhängige IT-Beratung &amp; KI-Expertise</title>
-    <link>/</link>
-    <description>Recent content on AI-Trust ZT GmbH – Unabhängige IT-Beratung &amp; KI-Expertise</description>
-    <generator>Hugo</generator>
-    <language>de-at</language>
-    <lastBuildDate>Mon, 01 Jan 2024 00:00:00 +0100</lastBuildDate>
-    <atom:link href="/index.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>Künstliche Intelligenz</title>
-      <link>/dienstleistungen/kuenstliche-intelligenz/</link>
-      <pubDate>Mon, 01 Jan 2024 00:00:00 +0100</pubDate>
-      <guid>/dienstleistungen/kuenstliche-intelligenz/</guid>
-      <description>&lt;p&gt;Von der Strategie über die Umsetzung bis zur Schulung: Wir begleiten Sie beim Einsatz von Künstlicher Intelligenz — unabhängig, praxisnah und wissenschaftlich fundiert.&lt;/p&gt;&#xA;&lt;h2 id=&#34;strategische-ki-beratung&#34;&gt;Strategische KI-Beratung&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;strong&gt;KI-Strategieentwicklung&lt;/strong&gt;: Gemeinsam identifizieren wir, wo KI in Ihrem Unternehmen den größten Mehrwert schafft&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Modellentwicklung und -optimierung&lt;/strong&gt;: Unternehmensspezifische KI-Modelle für Prognosen, Automatisierung und Entscheidungsunterstützung&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;KI-Projektbegleitung&lt;/strong&gt;: Von der Machbarkeitsanalyse über die Implementierung bis zum produktiven Betrieb&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2 id=&#34;workshop-reihe-ki-verstehen-und-gestalten&#34;&gt;Workshop-Reihe: „KI verstehen und gestalten&amp;quot;&lt;/h2&gt;&#xA;&lt;p&gt;Unsere bewährte Workshop-Reihe richtet sich an Fachkräfte und Teams, die KI strategisch einsetzen möchten — unabhängig vom Vorwissen.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>DI Herbert Mühlburger, BSc</title>
-      <link>/team/herbert-muehlburger/</link>
-      <pubDate>Mon, 19 Nov 2018 10:47:58 +1000</pubDate>
-      <guid>/team/herbert-muehlburger/</guid>
-      <description>&lt;p&gt;DI Herbert Mühlburger ist staatlich befugter und beeideter IT-Ziviltechniker (Zivilingenieur für Softwareentwicklung – Wirtschaft) und Gründer der AI-Trust ZT GmbH. Er verfügt über mehr als 15 Jahre Erfahrung in der IT-Branche — an der Schnittstelle von Industrie und Wissenschaft.&lt;/p&gt;&#xA;&lt;h2 id=&#34;berufliche-laufbahn&#34;&gt;Berufliche Laufbahn&lt;/h2&gt;&#xA;&lt;p&gt;Herbert Mühlburger verbindet über 15 Jahre Erfahrung aus Industrie und Wissenschaft. Nach mehreren Jahren als Software Engineer und Business Intelligence Consultant an der TU Graz sammelte er internationale Projekterfahrung im deutschen Finanzsektor (Dr. Nagler &amp;amp; Company) und in der Forschung an der TU Graz. Als IT-Projektmanager bei SCOOP &amp;amp; SPOON und anschließend als Senior IT-Solution Architect bei BearingPoint Technology (Infonova) verantwortete er komplexe IT-Projekte für Unternehmen in Österreich und international.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>IT-Gutachten &amp; Sachverständigentätigkeit</title>
-      <link>/dienstleistungen/it-gutachten/</link>
-      <pubDate>Mon, 01 Jan 2024 00:00:00 +0100</pubDate>
-      <guid>/dienstleistungen/it-gutachten/</guid>
-      <description>&lt;p&gt;Als staatlich befugter IT-Ziviltechniker erstellen wir unabhängige IT-Gutachten, die als &lt;strong&gt;öffentliche Urkunden&lt;/strong&gt; anerkannt werden. Unsere Gutachten bieten eine belastbare Grundlage für unternehmerische, behördliche und gerichtliche Entscheidungen.&lt;/p&gt;&#xA;&lt;h2 id=&#34;was-wir-bieten&#34;&gt;Was wir bieten&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;strong&gt;Privatgutachten&lt;/strong&gt;: Unabhängige Bewertung von IT-Systemen, Software-Projekten und technischen Sachverhalten&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Gerichtsgutachten&lt;/strong&gt;: Als Nichtamtlicher Sachverständiger (NASV) erstellen wir Gutachten für Gerichte und Behörden&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;IT-Zertifikate und Bestätigungen&lt;/strong&gt;: Rechtssichere Nachweise für Ausschreibungen, Investoren und interne Dokumentation&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Projektprüfung und -bewertung&lt;/strong&gt;: Objektive Einschätzung von IT-Projekten hinsichtlich Qualität, Sicherheit und Wirtschaftlichkeit&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2 id=&#34;warum-ein-it-ziviltechniker&#34;&gt;Warum ein IT-Ziviltechniker?&lt;/h2&gt;&#xA;&lt;p&gt;Unsere Gutachten genießen gemäß § 292 der Zivilprozessordnung den Status behördlicher Dokumente. Das gibt Ihnen Rechtssicherheit und Glaubwürdigkeit – gegenüber Geschäftspartnern, Gerichten und Behörden.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>IT-Sicherheit &amp; Datenschutz</title>
-      <link>/dienstleistungen/it-sicherheit-datenschutz/</link>
-      <pubDate>Mon, 01 Jan 2024 00:00:00 +0100</pubDate>
-      <guid>/dienstleistungen/it-sicherheit-datenschutz/</guid>
-      <description>&lt;p&gt;Sichere IT-Systeme und konformer Datenschutz gehören zusammen. Wir beraten Sie herstellerunabhängig bei der Absicherung Ihrer IT-Infrastruktur und der Umsetzung der DSGVO — pragmatisch, technisch fundiert und rechtssicher.&lt;/p&gt;&#xA;&lt;h2 id=&#34;it-sicherheit&#34;&gt;IT-Sicherheit&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;strong&gt;Sicherheitsanalysen&lt;/strong&gt;: Bewertung bestehender IT-Infrastrukturen auf Schwachstellen und Risiken&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Sicherheitskonzepte&lt;/strong&gt;: Entwicklung maßgeschneiderter Sicherheitsarchitekturen&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;IT-Infrastrukturplanung&lt;/strong&gt;: Beratung bei Aufbau und Optimierung Ihrer IT-Landschaft&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Prüfung und Überwachung&lt;/strong&gt;: Unabhängige Prüfung von IT-Systemen und Sicherheitsmaßnahmen&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2 id=&#34;datenschutz--dsgvo&#34;&gt;Datenschutz &amp;amp; DSGVO&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;strong&gt;DSGVO-Compliance-Beratung&lt;/strong&gt;: Analyse Ihrer IT-Systeme und Prozesse auf Datenschutzkonformität&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Technische und organisatorische Maßnahmen (TOM)&lt;/strong&gt;: Konzeption und Bewertung geeigneter Schutzmaßnahmen&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Datenschutz-Folgenabschätzung&lt;/strong&gt;: Risikobewertung bei der Verarbeitung sensibler Daten&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Gutachten zum Datenschutz&lt;/strong&gt;: Unabhängige Beurteilung Ihrer Datenschutzmaßnahmen als IT-Ziviltechniker&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2 id=&#34;unser-vorteil&#34;&gt;Unser Vorteil&lt;/h2&gt;&#xA;&lt;p&gt;Als IT-Ziviltechniker sind wir keinem Hersteller verpflichtet. Unsere Empfehlungen basieren ausschließlich auf Ihren Anforderungen — objektiv, technisch fundiert und wirtschaftlich sinnvoll.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Software-Entwicklung &amp; Architektur</title>
-      <link>/dienstleistungen/software-entwicklung/</link>
-      <pubDate>Mon, 01 Jan 2024 00:00:00 +0100</pubDate>
-      <guid>/dienstleistungen/software-entwicklung/</guid>
-      <description>&lt;p&gt;Von der Konzeption bis zum produktiven Betrieb: Wir entwickeln individuelle Softwarelösungen und entwerfen skalierbare Architekturen — mit dem Qualitätsanspruch eines IT-Ziviltechnikers.&lt;/p&gt;&#xA;&lt;h2 id=&#34;ki-gestützte-entwicklung&#34;&gt;KI-gestützte Entwicklung&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;strong&gt;Agentic AI Development&lt;/strong&gt;: Entwicklung autonomer KI-Agenten, die komplexe Aufgaben selbstständig planen, ausführen und iterativ lösen&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;RAG-Systeme (Retrieval-Augmented Generation)&lt;/strong&gt;: Wissensbasierte KI-Systeme, die auf Ihre Unternehmensdaten zugreifen und präzise Antworten liefern&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;MCP-Integrationen (Model Context Protocol)&lt;/strong&gt;: Anbindung von KI-Modellen an Ihre bestehenden Tools, Datenquellen und Systeme über standardisierte Schnittstellen&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Air-Gapped KI-Lösungen&lt;/strong&gt;: Sichere, netzwerkisolierte KI-Systeme für sensible Umgebungen — on-premise, ohne Datenabfluss&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Agentic Coding&lt;/strong&gt;: KI-gestützte Softwareentwicklung mit modernen Coding-Agenten für schnellere, qualitativ hochwertige Ergebnisse&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2 id=&#34;architektur--entwicklung&#34;&gt;Architektur &amp;amp; Entwicklung&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;strong&gt;Solution Architecture&lt;/strong&gt;: Entwurf skalierbarer, wartbarer Software-Architekturen, abgestimmt auf Ihre Geschäftsanforderungen&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Individuelle Softwareentwicklung&lt;/strong&gt;: Maßgeschneiderte Anwendungen und Systeme mit agilen Methoden (Scrum, Kanban)&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Technische Projektbegleitung&lt;/strong&gt;: Unterstützung Ihrer Teams bei komplexen Entwicklungsprojekten — von der Planung bis zum Go-Live&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2 id=&#34;qualität--sicherheit&#34;&gt;Qualität &amp;amp; Sicherheit&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;strong&gt;Software-Qualitätsüberprüfung&lt;/strong&gt;: Unabhängige Bewertung bestehender Software hinsichtlich Codequalität, Architektur, Wartbarkeit und technischer Schulden&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Secure Coding &amp;amp; Security Reviews&lt;/strong&gt;: Analyse und Härtung von Anwendungen nach etablierten Sicherheitsstandards (OWASP, Secure SDLC)&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2 id=&#34;für-wen&#34;&gt;Für wen&lt;/h2&gt;&#xA;&lt;p&gt;Unternehmen, die KI-gestützte Anwendungen entwickeln, bestehende Systeme modernisieren oder sichere, netzwerkisolierte Lösungen benötigen — und dabei auf unabhängige, herstellerneutrale Expertise setzen.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>AGB</title>
-      <link>/abg/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>/abg/</guid>
-      <description>&lt;p&gt;Unsere &lt;a href=&#34;/d/AGB.pdf&#34;&gt;Allgemeinden Geschäfts- (AGB) und Nutzungsbedingungen&lt;/a&gt; finden Sie &lt;a href=&#34;/d/AGB.pdf&#34;&gt;hier&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt;Laßnitzhöhe, im Jänner 2025.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Datenschutz</title>
-      <link>/datenschutz/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>/datenschutz/</guid>
-      <description>&lt;h1 id=&#34;datenschutzerklärung&#34;&gt;Datenschutzerklärung&lt;/h1&gt;&#xA;&lt;p&gt;Der Schutz Ihrer persönlichen Daten ist uns wichtig. Wir verarbeiten Ihre Daten ausschließlich im Rahmen der gesetzlichen Bestimmungen (DSGVO, DSG 2000, TKG 2003). Nachfolgend informieren wir Sie über die wichtigsten Aspekte der Datenverarbeitung im Rahmen unserer Website.&lt;/p&gt;&#xA;&lt;h1 id=&#34;wer-ist-für-die-verarbeitung-von-daten-verantwortlich-und-wie-erreichen-sie-uns&#34;&gt;Wer ist für die Verarbeitung von Daten verantwortlich und wie erreichen Sie uns?&lt;/h1&gt;&#xA;&lt;pre&gt;&lt;code&gt;AI-Trust ZT GmbH&#xA;FB-Nummer: FN 597441 s&#xA;Staatlich befugter und beeideter IT-Ziviltechniker&#xA;Ingenieurkonsulent für Softwareentwicklung - Wirtschaft&#xA;Am Quellenhof 2 / 3&#xA;A-8301 Laßnitzhöhe&#xA;Österreich&#xA;&#xA;UID-Nummer: ATU79081949&#xA;&lt;/code&gt;&lt;/pre&gt;&#xA;&lt;h2 id=&#34;sie-erreichen-uns-unter&#34;&gt;Sie erreichen uns unter&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Mobil: +43 660 311 4909&lt;/li&gt;&#xA;&lt;li&gt;E-Mail: &lt;a href=&#34;mailto:office@it-zt.at&#34;&gt;office@it-zt.at&lt;/a&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h1 id=&#34;kontakt-mit-uns&#34;&gt;Kontakt mit uns&lt;/h1&gt;&#xA;&lt;p&gt;Wenn Sie per Formular auf der Website oder per E-Mail Kontakt mit uns aufnehmen, werden Ihre angegebenen Daten zwecks Bearbeitung der Anfrage und für den Fall von Anschlussfragen sechs Monate bei uns gespeichert. Diese Daten geben wir nicht ohne Ihre Einwilligung weiter.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Impressum</title>
-      <link>/impressum/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>/impressum/</guid>
-      <description>&lt;p&gt;Die Webseiten von &lt;a href=&#34;/&#34;&gt;www.it-zt.at&lt;/a&gt; werden zur Verfügung gestellt von&lt;/p&gt;&#xA;&lt;pre&gt;&lt;code&gt;AI-Trust ZT GmbH&#xA;Staatlich befugter und beeideter IT-Ziviltechniker&#xA;Ingenieurkonsulent für Softwareentwicklung - Wirtschaft&#xA;Geschäftsführer: DI Herbert Mühlburger - IT-Ziviltechniker&#xA;Gesellschaftsanteile: DI Herbert Mühlburger (100 %)&#xA;&#xA;Am Quellenhof 2/3&#xA;8301 Laßnitzhöhe&#xA;Österreich&#xA;Mobil: +43 660 311 4909&#xA;E-Mail: [office@it-zt.at](mailto:office@it-zt.at)&#xA;&#xA;UID-Nummer: ATU79081949&#xA;FN: 597441 s&#xA;FB-Gericht: Graz&#xA;Firmensitz: 8301 Laßnitzhöhe&#xA;&lt;/code&gt;&lt;/pre&gt;&#xA;&lt;h1 id=&#34;berufsbezeichnung&#34;&gt;Berufsbezeichnung&lt;/h1&gt;&#xA;&lt;pre&gt;&lt;code&gt;Staatlich befugter und beeideter IT-Ziviltechniker&#xA;Ingenieurkonsulent für Softwareentwicklung - Wirtschaft&#xA;&lt;/code&gt;&lt;/pre&gt;&#xA;&lt;h1 id=&#34;kammerzugehörigkeit&#34;&gt;Kammerzugehörigkeit&lt;/h1&gt;&#xA;&lt;pre&gt;&lt;code&gt;Mitglied der Ziviltechnikerkammer für Steiermark und Kärnten&#xA;Sektion Zivilingenieure&#xA;Schönaugasse 7/1&#xA;A-8010 Graz&#xA;T: +43 316 826 3440&#xA;&lt;/code&gt;&lt;/pre&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://www.ztkammer.at&#34;&gt;www.ztkammer.at&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>IT-Ziviltechniker</title>
-      <link>/it-ziviltechniker/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>/it-ziviltechniker/</guid>
-      <description>&lt;p&gt;IT-Ziviltechniker sind staatlich befugte und beeidete Experten im Bereich der Informationstechnologie (IT). Sie verfügen über die höchste Ingenieurs-Akkreditierung in Österreich und dürfen öffentliche Urkunden nach dem &lt;a href=&#34;https://www.ris.bka.gv.at/eli/bgbl/i/2019/29/P3/NOR40213929&#34;&gt;Ziviltechnikergesetz&lt;/a&gt; ausstellen. Ihre herstellerunabhängige und objektive Arbeit bringt hohen Mehrwert im IT-Umfeld, insbesondere durch ihre &lt;strong&gt;gutachterliche Tätigkeit&lt;/strong&gt;.&lt;/p&gt;&#xA;&lt;h2 id=&#34;gutachterliche-tätigkeit-und-öffentlicher-glaube&#34;&gt;Gutachterliche Tätigkeit und öffentlicher Glaube&lt;/h2&gt;&#xA;&lt;p&gt;Eine zentrale Aufgabe von IT-Ziviltechnikern ist die Erstellung von &lt;strong&gt;Gutachten&lt;/strong&gt;. Diese Gutachten werden als &lt;strong&gt;öffentliche Urkunden&lt;/strong&gt; mit besonderer Glaubwürdigkeit anerkannt. Im IT-Umfeld sind solche Gutachten von großem Wert, da sie als objektive, rechtlich anerkannte Dokumente bei IT-Projekten, Sicherheitsprüfungen und Zertifizierungen dienen. Sie bieten Unternehmen und Institutionen eine verlässliche Basis für Entscheidungen und können in rechtlichen Auseinandersetzungen als neutraler Beweis herangezogen werden.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Kontakt</title>
-      <link>/anfragen/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>/anfragen/</guid>
-      <description>&lt;p&gt;Wie wir Sie als staatlich befugter und beeideter, unabhängiger IT-Ziviltechniker unterstützen können, klären wir gerne in einem &lt;strong&gt;unverbindlichen Erstgespräch&lt;/strong&gt;.&lt;/p&gt;&#xA;&lt;p&gt;Kontaktieren Sie uns:&lt;/p&gt;&#xA;&lt;pre&gt;&lt;code&gt;AI-Trust ZT GmbH&#xA;Am Quellenhof 2 / 3&#xA;8301 Laßnitzhöhe&#xA;Österreich&#xA;&lt;/code&gt;&lt;/pre&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;per Telefon: &lt;a href=&#34;tel:+436603114909&#34;&gt;+43 660 311 4909&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;per Email: &lt;a href=&#34;mailto:office@it-zt.at&#34;&gt;office@it-zt.at&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;per LinkedIn: &lt;a href=&#34;https://www.linkedin.com/in/herbert-muehlburger/&#34;&gt;Herbert Mühlburger&lt;/a&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;Wir freuen uns auf Ihre Anfrage.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Publications</title>
-      <link>/publikationen/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>/publikationen/</guid>
-      <description>&lt;h1 id=&#34;scientific-publications&#34;&gt;Scientific Publications&lt;/h1&gt;&#xA;&lt;p&gt;Our work is grounded in science. DI Herbert Mühlburger actively conducts research at the intersection of Artificial Intelligence, Fault Diagnosis, and Cybersecurity — in collaboration with Graz University of Technology.&lt;/p&gt;&#xA;&lt;p&gt;ORCID: &lt;a href=&#34;https://orcid.org/0000-0002-7672-0501&#34;&gt;0000-0002-7672-0501&lt;/a&gt; | &lt;a href=&#34;https://scholar.google.com/citations?user=KEPj-L0AAAAJ&#34;&gt;Google Scholar&lt;/a&gt; | &lt;a href=&#34;https://www.tugraz.at/institute/sai/research/group-wotawa/publications&#34;&gt;TU Graz – Group Wotawa Publications&lt;/a&gt;&lt;/p&gt;&#xA;&lt;hr&gt;&#xA;&lt;h2 id=&#34;ai-based-fault-diagnosis-and-cyber-physical-systems&#34;&gt;AI-Based Fault Diagnosis and Cyber-Physical Systems&lt;/h2&gt;&#xA;&lt;p&gt;&lt;strong&gt;GEMMA-FD: Zero-Shot Fault Detection in Heat Pumps Using Multimodal Language Models&lt;/strong&gt;&#xA;36th International Conference on Principles of Diagnosis and Resilient Systems (DX 2025)&#xA;DOI: &lt;a href=&#34;https://doi.org/10.4230/OASIcs.DX.2025.12&#34;&gt;10.4230/OASIcs.DX.2025.12&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-  </channel>
-</rss>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Home | AI-Trust ZT | KI-Ziviltechniker</title><link>https://www.it-zt.at/</link><atom:link href="https://www.it-zt.at/index.xml" rel="self" type="application/rss+xml"/><description>Home</description><generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>de-AT</language><lastBuildDate>Wed, 16 Dec 2026 00:00:00 +0000</lastBuildDate><image><url>https://www.it-zt.at/media/logo.svg</url><title>Home</title><link>https://www.it-zt.at/</link></image><item><title>Allgemeine Geschäftsbedingungen</title><link>https://www.it-zt.at/agb/</link><pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate><guid>https://www.it-zt.at/agb/</guid><description>&lt;p>Unsere &lt;a href="https://www.it-zt.at/d/AGB.pdf">Allgemeinen Geschäfts- und Nutzungsbedingungen für Leistungen des IT-Ziviltechnikers (PDF)&lt;/a> gelten für alle Leistungen der AI-Trust ZT GmbH.&lt;/p>
+&lt;p>Laßnitzhöhe, im Jänner 2025.&lt;/p></description></item><item><title>Datenschutz</title><link>https://www.it-zt.at/privacy/</link><pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate><guid>https://www.it-zt.at/privacy/</guid><description>&lt;p>Der Schutz Ihrer persönlichen Daten ist uns wichtig. Wir verarbeiten Ihre Daten ausschließlich im Rahmen der gesetzlichen Bestimmungen (DSGVO, DSG, TKG 2021). Hier informieren wir Sie über die Datenverarbeitung auf dieser Website.&lt;/p>
+&lt;h2 id="verantwortlicher">Verantwortlicher&lt;/h2>
+&lt;p>AI-Trust ZT GmbH&lt;br>
+Staatlich befugter und beeideter IT-Ziviltechniker&lt;br>
+Ingenieurkonsulent für Softwareentwicklung – Wirtschaft&lt;br>
+Am Quellenhof 2/3, 8301 Laßnitzhöhe, Österreich&lt;br>
+Firmenbuchnummer: FN 597441 s, UID-Nummer: ATU79081949&lt;/p>
+&lt;p>Mobil: &lt;a href="tel:&amp;#43;436603114909">+43 660 311 4909&lt;/a>&lt;br>
+E-Mail: &lt;a href="mailto:office@it-zt.at">office@it-zt.at&lt;/a>&lt;/p>
+&lt;p>Unseren Datenschutzkoordinator erreichen Sie unter &lt;a href="mailto:office@it-zt.at">office@it-zt.at&lt;/a>.&lt;/p>
+&lt;h2 id="grundsatz">Grundsatz&lt;/h2>
+&lt;p>Diese Website wird als statische Seite ausgeliefert. Sie verwendet keine Kontaktformulare, keine Cookies und keine Dienste von Drittanbietern. Schriften, Bilder und Skripte werden von unserem eigenen Server geladen. Es findet keine Einbindung von Social-Media-Diensten, externen Schriftbibliotheken oder Werbenetzwerken statt.&lt;/p>
+&lt;h2 id="kontakt-mit-uns">Kontakt mit uns&lt;/h2>
+&lt;p>Wenn Sie per E-Mail oder Telefon Kontakt mit uns aufnehmen, verarbeiten wir die von Ihnen angegebenen Daten zur Bearbeitung Ihrer Anfrage und für Anschlussfragen. Rechtsgrundlage ist die Anbahnung oder Erfüllung eines Vertrags (Art. 6 Abs. 1 lit. b DSGVO) oder unser berechtigtes Interesse an der Beantwortung von Anfragen (Art. 6 Abs. 1 lit. f DSGVO). Anfragen ohne Vertragsabschluss löschen wir nach sechs Monaten. Daten aus Vertragsverhältnissen bewahren wir im Rahmen der gesetzlichen Aufbewahrungspflichten auf. Wir geben diese Daten nicht ohne Ihre Einwilligung weiter.&lt;/p>
+&lt;h2 id="server-logfiles">Server-Logfiles&lt;/h2>
+&lt;p>Beim Aufruf der Website speichert der Webserver die Verbindungsdaten in Server-Logfiles: Datum und Uhrzeit des Zugriffs, aufgerufene Seite, IP-Adresse, Referrer-URL, übertragene Datenmenge sowie Browser und Betriebssystem. Wir benötigen diese Daten, um die Website auszuliefern, Fehler zu beheben und die Website vor Angriffen zu schützen. Rechtsgrundlage ist unser berechtigtes Interesse am sicheren Betrieb (Art. 6 Abs. 1 lit. f DSGVO). Die Logfiles werden nach spätestens 30 Tagen gelöscht, sofern kein sicherheitsrelevanter Vorfall eine längere Aufbewahrung erfordert.&lt;/p>
+&lt;h2 id="web-analyse-mit-matomo">Web-Analyse mit Matomo&lt;/h2>
+&lt;p>Wir setzen das Open-Source-Werkzeug Matomo ein, das wir selbst auf eigenem Server betreiben. Matomo läuft auf dieser Website ohne Cookies: Es werden keine Dateien auf Ihrem Endgerät gespeichert und keine Daten aus Ihrem Endgerät ausgelesen, die nicht für die Auslieferung der Seite erforderlich sind. IP-Adressen werden vor der Speicherung gekürzt, sodass kein Rückschluss auf Ihre Person möglich ist. Die Daten verlassen unseren Server nicht und werden nicht an Dritte weitergegeben.&lt;/p>
+&lt;p>Wir nutzen die Auswertung ausschließlich, um zu verstehen, welche Inhalte gelesen werden und wie wir die Website verbessern können (Art. 6 Abs. 1 lit. f DSGVO). Matomo respektiert die Einstellung „Do Not Track“ Ihres Browsers: Ist sie aktiviert, wird Ihr Besuch nicht erfasst.&lt;/p>
+&lt;h2 id="externe-links">Externe Links&lt;/h2>
+&lt;p>Diese Website enthält Links zu externen Seiten, zum Beispiel zu Publikationsverzeichnissen, zur Ziviltechnikerkammer und zu Medienberichten. Beim Anklicken verlassen Sie unsere Website. Für die Datenverarbeitung auf diesen Seiten sind deren Betreiber verantwortlich.&lt;/p>
+&lt;h2 id="ihre-rechte">Ihre Rechte&lt;/h2>
+&lt;p>Ihnen stehen bezüglich Ihrer bei uns gespeicherten Daten die Rechte auf Auskunft, Berichtigung, Löschung, Einschränkung, Datenübertragbarkeit, Widerruf und Widerspruch zu. Wenden Sie sich dazu an &lt;a href="mailto:office@it-zt.at">office@it-zt.at&lt;/a>. Wenn Sie glauben, dass die Verarbeitung Ihrer Daten gegen das Datenschutzrecht verstößt, können Sie sich bei uns oder bei der österreichischen Datenschutzbehörde (&lt;a href="https://www.dsb.gv.at" target="_blank" rel="noopener">www.dsb.gv.at&lt;/a>) beschweren.&lt;/p>
+&lt;p>Stand: Dezember 2026. Siehe auch &lt;a href="https://www.it-zt.at/terms/">Impressum&lt;/a>.&lt;/p></description></item><item><title>Impressum</title><link>https://www.it-zt.at/terms/</link><pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate><guid>https://www.it-zt.at/terms/</guid><description>&lt;p>Die Webseiten von &lt;a href="https://www.it-zt.at/">www.it-zt.at&lt;/a> und &lt;a href="https://www.ai-trust.at" target="_blank" rel="noopener">www.ai-trust.at&lt;/a> werden zur Verfügung gestellt von&lt;/p>
+&lt;p>&lt;strong>AI-Trust ZT GmbH&lt;/strong>&lt;br>
+Staatlich befugter und beeideter IT-Ziviltechniker&lt;br>
+Ingenieurkonsulent für Softwareentwicklung – Wirtschaft&lt;br>
+Geschäftsführer: DI Herbert Mühlburger, BSc, IT-Ziviltechniker&lt;br>
+Gesellschaftsanteile: DI Herbert Mühlburger (100 %)&lt;/p>
+&lt;p>Am Quellenhof 2/3&lt;br>
+8301 Laßnitzhöhe&lt;br>
+Österreich&lt;br>
+Mobil: &lt;a href="tel:&amp;#43;436603114909">+43 660 311 4909&lt;/a>&lt;br>
+E-Mail: &lt;a href="mailto:office@it-zt.at">office@it-zt.at&lt;/a>&lt;/p>
+&lt;p>UID-Nummer: ATU79081949&lt;br>
+Firmenbuchnummer: FN 597441 s&lt;br>
+Firmenbuchgericht: Landesgericht Graz&lt;br>
+Firmensitz: 8301 Laßnitzhöhe&lt;/p>
+&lt;h2 id="berufsbezeichnung">Berufsbezeichnung&lt;/h2>
+&lt;p>Staatlich befugter und beeideter IT-Ziviltechniker&lt;br>
+Ingenieurkonsulent für Softwareentwicklung – Wirtschaft&lt;br>
+Verliehen in der Republik Österreich&lt;/p>
+&lt;h2 id="kammerzugehörigkeit">Kammerzugehörigkeit&lt;/h2>
+&lt;p>Mitglied der Kammer der ZiviltechnikerInnen für Steiermark und Kärnten&lt;br>
+Sektion Zivilingenieure&lt;br>
+Schönaugasse 7/1, 8010 Graz&lt;br>
+Telefon: +43 316 826 3440&lt;br>
+&lt;a href="https://www.ztkammer.at" target="_blank" rel="noopener">www.ztkammer.at&lt;/a>&lt;/p>
+&lt;h2 id="berufsgruppe">Berufsgruppe&lt;/h2>
+&lt;p>Freie Berufe, Informationstechnologie&lt;/p>
+&lt;h2 id="berufsrechtliche-vorschriften">Berufsrechtliche Vorschriften&lt;/h2>
+&lt;p>&lt;a href="https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&amp;amp;Gesetzesnummer=20010625" target="_blank" rel="noopener">Ziviltechnikergesetz 2019 – ZTG 2019 (BGBl. I Nr. 29/2019)&lt;/a>, abrufbar im Rechtsinformationssystem des Bundes.&lt;/p>
+&lt;h2 id="geschäftsbedingungen">Geschäftsbedingungen&lt;/h2>
+&lt;p>Unsere &lt;a href="https://www.it-zt.at/d/AGB.pdf">Allgemeinen Geschäfts- und Nutzungsbedingungen (PDF)&lt;/a> gelten für alle Leistungen der AI-Trust ZT GmbH.&lt;/p>
+&lt;h2 id="beschwerden">Beschwerden&lt;/h2>
+&lt;p>Beschwerden richten Sie bitte an &lt;a href="mailto:office@it-zt.at">office@it-zt.at&lt;/a>. Wir bemühen uns um eine rasche und einvernehmliche Lösung.&lt;/p>
+&lt;h2 id="haftung-für-inhalte-und-links">Haftung für Inhalte und Links&lt;/h2>
+&lt;p>Die Inhalte dieser Website wurden sorgfältig erstellt. Für Richtigkeit, Vollständigkeit und Aktualität übernehmen wir keine Gewähr. Für Inhalte verlinkter externer Seiten sind ausschließlich deren Betreiber verantwortlich. Zum Zeitpunkt der Verlinkung waren keine rechtswidrigen Inhalte erkennbar.&lt;/p>
+&lt;h2 id="urheberrecht">Urheberrecht&lt;/h2>
+&lt;p>Texte, Grafiken und Gestaltung dieser Website sind urheberrechtlich geschützt. Jede Verwendung außerhalb der Grenzen des Urheberrechts bedarf unserer schriftlichen Zustimmung.&lt;/p>
+&lt;h2 id="bildnachweis">Bildnachweis&lt;/h2>
+&lt;p>Porträt Herbert Mühlburger: Foto Robert Anagnostopoulos. Logoband: AI-Trust ZT GmbH. zt-Logo und Mitgliedslogo: Bundeskammer der ZiviltechnikerInnen (&lt;a href="https://www.zt-logo.at/" target="_blank" rel="noopener">zt-logo.at&lt;/a>).&lt;/p></description></item><item><title>IT-Ziviltechniker: staatlich befugt, beeidet, unabhängig</title><link>https://www.it-zt.at/it-ziviltechniker/</link><pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate><guid>https://www.it-zt.at/it-ziviltechniker/</guid><description>&lt;p>&lt;strong>IT-Ziviltechniker&lt;/strong> sind staatlich befugte und beeidete Ingenieurkonsulentinnen und Ingenieurkonsulenten für Informationstechnologie. Sie tragen die höchste staatliche Befugnis für technische Fachleute in Österreich und dürfen nach dem &lt;a href="https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&amp;amp;Gesetzesnummer=20010625" target="_blank" rel="noopener">Ziviltechnikergesetz 2019&lt;/a> öffentliche Urkunden ausstellen. Ihre Arbeit ist herstellerunabhängig, objektiv und persönlich haftend.&lt;/p>
+&lt;h2 id="was-ein-it-ziviltechniker-ist">Was ein IT-Ziviltechniker ist&lt;/h2>
+&lt;p>Die Befugnis verleiht die Republik Österreich. Voraussetzung sind ein einschlägiges Hochschulstudium, mehrjährige Praxis und die Ziviltechnikerprüfung, die auch das Berufs-, Verwaltungs- und Zivilrecht umfasst. Danach legt der Ziviltechniker einen Eid auf die Einhaltung der Gesetze und die gewissenhafte Ausübung des Berufs ab. Die Berufsbezeichnung lautet „Ingenieurkonsulent für Informationstechnologie“ oder, wie bei uns, „Ingenieurkonsulent für Softwareentwicklung – Wirtschaft“.&lt;/p>
+&lt;p>IT-Ziviltechniker sind Freiberufler. Sie dürfen weder Lizenzen noch Hardware verkaufen und keine ausführende Tätigkeit mit ihrer gutachterlichen Tätigkeit vermischen. Diese Trennung ist gesetzlich vorgeschrieben und der Grund, warum ihre Einschätzung als neutral gilt.&lt;/p>
+&lt;h2 id="was-ein-it-ziviltechniker-darf">Was ein IT-Ziviltechniker darf&lt;/h2>
+&lt;p>Nach § 3 ZTG 2019 umfasst die Befugnis auf dem Gebiet der Informationstechnologie:&lt;/p>
+&lt;ul>
+&lt;li>&lt;strong>Planung und Beratung:&lt;/strong> Konzeption von IT- und KI-Systemen, Anforderungen, Architektur und Machbarkeit.&lt;/li>
+&lt;li>&lt;strong>Prüfung und Überwachung:&lt;/strong> Abnahmen, Sicherheitsprüfungen, Evaluierung von Software und KI-Systemen, laufende Kontrolle.&lt;/li>
+&lt;li>&lt;strong>Gutachten, Befunde und Bestätigungen:&lt;/strong> als öffentliche Urkunden für Auftraggeber, Zertifizierungsstellen, Schiedsgerichte, Gerichte und Behörden.&lt;/li>
+&lt;li>&lt;strong>Koordination und Mediation:&lt;/strong> Vermittlung zwischen Auftraggeber, Lieferanten und Betreibern, auch in Streitfällen.&lt;/li>
+&lt;li>&lt;strong>Treuhänderische Leistungen:&lt;/strong> etwa Verwahrung von Quellcode und Schlüsselmaterial oder die Begleitung von Vergaben.&lt;/li>
+&lt;li>&lt;strong>Berufsmäßige Vertretung:&lt;/strong> Vertretung vor Behörden und öffentlichen Körperschaften in IT-Angelegenheiten.&lt;/li>
+&lt;/ul>
+&lt;h2 id="öffentliche-urkunde-und-öffentlicher-glaube">Öffentliche Urkunde und öffentlicher Glaube&lt;/h2>
+&lt;p>Ziviltechniker sind mit öffentlichem Glauben versehene Personen. Die von ihnen ausgestellten Urkunden gelten nach &lt;a href="https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&amp;amp;Gesetzesnummer=10001699&amp;amp;Paragraf=292" target="_blank" rel="noopener">§ 292 Zivilprozessordnung&lt;/a> als öffentliche Urkunden: Sie begründen den vollen Beweis dessen, was darin bestätigt wird. Ein Gutachten eines IT-Ziviltechnikers hat damit vor Gerichten und Behörden dieselbe Stellung wie ein behördliches Dokument.&lt;/p>
+&lt;p>Für Unternehmen heißt das: Eine Bestätigung des IT-Ziviltechnikers über eine Abnahme, eine Sicherheitsprüfung oder die Eigenschaften eines KI-Systems ist ein belastbarer Nachweis gegenüber Geschäftspartnern, Versicherungen, Aufsichtsbehörden und Investoren.&lt;/p>
+&lt;h2 id="wann-sie-einen-it-ziviltechniker-brauchen">Wann Sie einen IT-Ziviltechniker brauchen&lt;/h2>
+&lt;ul>
+&lt;li>Sie führen ein KI-System ein und müssen Sorgfalt nach der KI-Verordnung nachweisen.&lt;/li>
+&lt;li>Sie nehmen eine Software ab oder streiten über Mängel und Mehrkosten.&lt;/li>
+&lt;li>Sie brauchen für eine Ausschreibung, eine Zertifizierung oder eine Förderung eine unabhängige technische Bestätigung.&lt;/li>
+&lt;li>Sie wollen wissen, ob ein System sicher ist, bevor Sie es kaufen oder in Betrieb nehmen.&lt;/li>
+&lt;li>Sie suchen in einem Schieds- oder Gerichtsverfahren einen IT-Sachverständigen mit öffentlichem Glauben.&lt;/li>
+&lt;/ul>
+&lt;h2 id="unterschied-zu-it-beratern-und-gerichtssachverständigen">Unterschied zu IT-Beratern und Gerichtssachverständigen&lt;/h2>
+&lt;table>
+&lt;thead>
+&lt;tr>
+&lt;th>Merkmal&lt;/th>
+&lt;th>IT-Ziviltechniker&lt;/th>
+&lt;th>IT-Berater&lt;/th>
+&lt;th>Allgemein beeideter Gerichtssachverständiger&lt;/th>
+&lt;/tr>
+&lt;/thead>
+&lt;tbody>
+&lt;tr>
+&lt;td>Befugnis&lt;/td>
+&lt;td>staatlich verliehen nach ZTG 2019&lt;/td>
+&lt;td>keine&lt;/td>
+&lt;td>gerichtliche Eintragung&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>Unabhängigkeit&lt;/td>
+&lt;td>gesetzlich verpflichtend, keine Hersteller- oder Lieferinteressen&lt;/td>
+&lt;td>nicht geregelt&lt;/td>
+&lt;td>im Verfahren verpflichtend&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>Dokumente&lt;/td>
+&lt;td>öffentliche Urkunden&lt;/td>
+&lt;td>private Berichte&lt;/td>
+&lt;td>Gerichtsgutachten im Auftrag des Gerichts&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>Tätig für&lt;/td>
+&lt;td>Unternehmen, Behörden, Schiedsgerichte, Gerichte&lt;/td>
+&lt;td>Unternehmen&lt;/td>
+&lt;td>Gerichte und Staatsanwaltschaften&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>Aufsicht&lt;/td>
+&lt;td>Kammer der ZiviltechnikerInnen, Disziplinarrecht&lt;/td>
+&lt;td>keine&lt;/td>
+&lt;td>Gericht&lt;/td>
+&lt;/tr>
+&lt;/tbody>
+&lt;/table>
+&lt;h2 id="it-ziviltechniker-in-der-steiermark">IT-Ziviltechniker in der Steiermark&lt;/h2>
+&lt;p>Die AI-Trust ZT GmbH ist eine Ziviltechnikergesellschaft mit Sitz in Laßnitzhöhe bei Graz. DI Herbert Mühlburger, BSc, ist staatlich befugter und beeideter IT-Ziviltechniker, Mitglied der Kammer der ZiviltechnikerInnen für Steiermark und Kärnten und Doctoral Researcher an der TU Graz. Schwerpunkte sind Künstliche Intelligenz, lokale KI-Systeme, Evaluierung und IT-Gutachten. Beispiele finden Sie unter &lt;a href="https://www.it-zt.at/#projekte">Projektbeispiele&lt;/a> und &lt;a href="https://www.it-zt.at/#gutachten">Gutachten&lt;/a>.&lt;/p>
+&lt;p>&lt;a href="mailto:office@it-zt.at?subject=Anfrage%20IT-Ziviltechniker">Erstgespräch anfragen&lt;/a>&lt;/p>
+&lt;p>Weitere Informationen zum Berufsstand: &lt;a href="https://www.arching.at/" target="_blank" rel="noopener">Bundeskammer der ZiviltechnikerInnen&lt;/a> und &lt;a href="https://www.ztkammer.at" target="_blank" rel="noopener">Kammer der ZiviltechnikerInnen für Steiermark und Kärnten&lt;/a>.&lt;/p></description></item><item><title>Publikationen</title><link>https://www.it-zt.at/publikationen/</link><pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate><guid>https://www.it-zt.at/publikationen/</guid><description>&lt;p>Unsere Arbeit beruht auf Forschung. DI Herbert Mühlburger, BSc, forscht an der TU Graz am Institute of Software Engineering and Artificial Intelligence in der Gruppe von Prof. Franz Wotawa, an der Schnittstelle von Künstlicher Intelligenz, Fehlerdiagnose und Cybersicherheit. Die Titel sind in der Originalsprache angegeben.&lt;/p>
+&lt;p>ORCID: &lt;a href="https://orcid.org/0000-0002-7672-0501" target="_blank" rel="noopener">0000-0002-7672-0501&lt;/a> | &lt;a href="https://scholar.google.com/citations?user=KEPj-L0AAAAJ" target="_blank" rel="noopener">Google Scholar&lt;/a> | &lt;a href="https://www.tugraz.at/institute/sai/research/group-wotawa/publications" target="_blank" rel="noopener">TU Graz – Group Wotawa Publications&lt;/a>&lt;/p>
+&lt;hr>
+&lt;h2 id="ai-based-fault-diagnosis-and-cyber-physical-systems">AI-Based Fault Diagnosis and Cyber-Physical Systems&lt;/h2>
+&lt;p>&lt;strong>GEMMA-FD: Zero-Shot Fault Detection in Heat Pumps Using Multimodal Language Models&lt;/strong>
+36th International Conference on Principles of Diagnosis and Resilient Systems (DX 2025)
+DOI: &lt;a href="https://doi.org/10.4230/OASIcs.DX.2025.12" target="_blank" rel="noopener">10.4230/OASIcs.DX.2025.12&lt;/a>&lt;/p>
+&lt;p>&lt;strong>FLEX: Fault Localization and Explanation Using Open-Source Large Language Models in Powertrain Systems&lt;/strong>
+35th International Conference on Principles of Diagnosis and Resilient Systems (DX 2024)
+DOI: &lt;a href="https://doi.org/10.4230/OASIcs.DX.2024.25" target="_blank" rel="noopener">10.4230/OASIcs.DX.2024.25&lt;/a>&lt;/p>
+&lt;p>&lt;strong>FaultLines — Evaluating the Efficacy of Open-Source Large Language Models for Fault Detection in Cyber-Physical Systems&lt;/strong> — &lt;em>Best Paper Award&lt;/em>
+6th IEEE International Conference on Artificial Intelligence Testing (AITest 2024)
+DOI: &lt;a href="https://doi.org/10.1109/AITest62860.2024.00014" target="_blank" rel="noopener">10.1109/AITest62860.2024.00014&lt;/a>&lt;/p>
+&lt;p>&lt;strong>Making Systems Fail-Aware — A Semi-Supervised Machine Learning Approach for Identifying Failures by Learning the Correct Behavior of a System&lt;/strong>
+IFAC-PapersOnLine, 2024
+DOI: &lt;a href="https://doi.org/10.1016/j.ifacol.2024.07.185" target="_blank" rel="noopener">10.1016/j.ifacol.2024.07.185&lt;/a>&lt;/p>
+&lt;h2 id="cybersecurity-and-intrusion-detection">Cybersecurity and Intrusion Detection&lt;/h2>
+&lt;p>&lt;strong>A Passive Testing Approach using a Semi-Supervised Intrusion Detection Model for SCADA Network Traffic&lt;/strong>
+4th IEEE International Conference on Artificial Intelligence Testing (AITest 2022)
+DOI: &lt;a href="https://doi.org/10.1109/AITest55621.2022.00015" target="_blank" rel="noopener">10.1109/AITest55621.2022.00015&lt;/a>&lt;/p>
+&lt;p>&lt;strong>On the Effects of Data Sampling for Deep Learning on Highly Imbalanced Data from SCADA Power Grid Substation Networks for Intrusion Detection&lt;/strong>
+21st IEEE International Conference on Software Quality, Reliability, and Security, 2021&lt;/p>
+&lt;h2 id="technology-enhanced-learning">Technology-Enhanced Learning&lt;/h2>
+&lt;p>&lt;strong>Google Glass in Face-to-face Lectures — Prototype and First Experiences&lt;/strong>
+International Journal of Interactive Mobile Technologies, 2016
+DOI: &lt;a href="https://doi.org/10.3991/ijim.v10i1.4834" target="_blank" rel="noopener">10.3991/ijim.v10i1.4834&lt;/a>&lt;/p>
+&lt;p>&lt;strong>Personal Learning Environment — A Conceptual Study&lt;/strong>
+International Journal of Emerging Technologies in Learning, 2010&lt;/p>
+&lt;p>&lt;strong>Will Personal Learning Environments Become Ubiquitous through the Use of Widgets?&lt;/strong>
+I-KNOW — 9th International Conference on Knowledge Management and Knowledge Technologies, 2009&lt;/p>
+&lt;h2 id="semantic-web-and-social-data">Semantic Web and Social Data&lt;/h2>
+&lt;p>&lt;strong>Semantically Driven Social Data Aggregation Interfaces for Research 2.0&lt;/strong>
+11th International Conference on Knowledge Management and Knowledge Technologies (i-KNOW 2011), ACM
+DOI: &lt;a href="https://doi.org/10.1145/2024288.2024339" target="_blank" rel="noopener">10.1145/2024288.2024339&lt;/a>&lt;/p>
+&lt;p>&lt;strong>@twitter Mining #Microblogs Using #Semantic Technologies&lt;/strong>
+6th Workshop on Semantic Web Applications and Perspectives (SWAP 2010)&lt;/p>
+&lt;p>&lt;strong>Getting Granular on Twitter: Tweets from a Conference and Their Limited Usefulness for Non-Participants&lt;/strong>
+IFIP Advances in Information and Communication Technology, 2010&lt;/p>
+&lt;h2 id="management-and-innovation">Management and Innovation&lt;/h2>
+&lt;p>&lt;strong>Management Control Systems in Post-Incubation of High-Technology Start-Ups&lt;/strong>
+24th International Association for Management of Technology Conference (IAMOT 2015)&lt;/p></description></item></channel></rss>

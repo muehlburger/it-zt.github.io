@@ -1,0 +1,15 @@
+# Netlify redirects
+# Automatically generated
+# Documentation: https://docs.netlify.com/routing/redirects/
+/abg/ /agb/
+/allgemeine-geschaeftsbedingungen-fuer-it-ziviltechniker-leistungen/ /agb/
+/datenschutz/ /privacy/
+/anfragen/ /
+/dienstleistungen/ /
+/dienstleistungen/it-gutachten/ /
+/dienstleistungen/kuenstliche-intelligenz/ /
+/dienstleistungen/it-sicherheit-datenschutz/ /
+/dienstleistungen/software-entwicklung/ /
+/team/ /
+/team/herbert-muehlburger/ /
+/impressum/ /terms/
